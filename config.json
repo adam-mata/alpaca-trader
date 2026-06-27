@@ -1,0 +1,10 @@
+{
+  "symbol": "SNOW",
+  "quantity": 100,
+  "take_profit_usd": 4.0,
+  "wait_for_profit_ticks": 10,
+  "direction_confirm_ticks": 2,
+  "leave_position_below": 20,
+  "wait_for_profit_usd": 1.0,
+  "paper_trading": true
+}

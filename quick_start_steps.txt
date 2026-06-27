@@ -1,0 +1,35 @@
+uv sync
+uv run python alpaca_trader.py
+
+ALPACA TRADING BOT - QUICK START CHECKLIST
+==========================================
+
+☐ STEP 1: Create Alpaca paper account
+   → Go to https://app.alpaca.markets
+   → Sign up / log in
+   → Switch to "Paper Trading" (top-right toggle)
+
+☐ STEP 2: Generate API keys
+   → Overview → Your API Keys → Regenerate
+   → Copy API Key ID and Secret Key
+
+☐ STEP 3: Fill in credentials
+   → Open config.py
+   → Set API_KEY = "your_key_id"
+   → Set API_SECRET = "your_secret_key"
+
+☐ STEP 4: Install the Alpaca library
+   → pip install alpaca-trade-api
+
+☐ STEP 5: Choose trading mode
+   → Open alpaca_trader.py
+   → In the if __name__ == "__main__" section
+   → Set ONE of the four if blocks to True
+
+☐ STEP 6: Run the bot (during US market hours!)
+   → python alpaca_trader.py
+   → Market hours: Mon-Fri 9:30 AM - 4:00 PM Eastern Time
+
+☐ STEP 7: Monitor logs and results
+
+☐ STEP 8: Stop with Ctrl+C (positions close automatically)

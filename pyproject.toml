@@ -1,0 +1,8 @@
+[project]
+name = "alpaca-trading-bot"
+version = "1.0.0"
+description = "Grid Reversal Trading Bot for Alpaca"
+requires-python = ">=3.9"
+dependencies = [
+    "alpaca-trade-api",
+]
